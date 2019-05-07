@@ -1,0 +1,6 @@
+Name | Type | Description
+-- | -- | --
+[Bitcoin](https://bitcoin.org/en/) | Public Blockchain - Platform | The first instance of blockchain technology in the form of digital cryptocurrency.
+[Ethereum](https://www.ethereum.org/) | Public Blockchain - Platform | An extension of Bitcoin's blockchain functionalities, including a Turing-Complete language called Solidity which allows arbitrary code to be executed and agreed upon globally. It enables smart-contracts.
+[Blockstack](https://blockstack.org/) | Public Blockchain - Platform | "A new decentralized internet where you own your data and your apps run locally without remote servers. Blockchain provides dentralized services for naming/DNS, identity, authentication and storage." [Link](https://github.com/blockstack/blockstack)
+[Chain](https://chain.com/) | Private Blockchain - Software| "Enterprise-grade blockchain infrastructure that enables organizations to build better financial services from the ground up." Made for financial institutions to generate private blockchains and manage asset transfers from within a closed network.
